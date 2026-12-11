@@ -574,3 +574,8 @@ strong { font-weight: 600; }
 
 .index-list__desc
 { font-weight: 500; color: var(--charcoal-soft)}
+h1, h2, h3, .brand-name, .index-list__title, .footer-name {
+  font-weight: 700;
+  font-variation-settings: "opsz" 11;
+}
+.page-hero h1, .hero h1 { font-weight: 600; }
