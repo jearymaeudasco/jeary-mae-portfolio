@@ -48,7 +48,7 @@ body {
   background: var(--warm-white);
   color: var(--charcoal);
   font-family: var(--font-body);
-  font-weight: 300;
+  font-weight: 400;
   font-size: var(--step-0);
   line-height: 1.7;
   -webkit-font-smoothing: antialiased;
@@ -61,7 +61,7 @@ img { max-width: 100%; display: block; }
 
 h1, h2, h3, h4 {
   font-family: var(--font-display);
-  font-weight: 400;
+  font-weight: 600;
   line-height: 1.1;
   margin: 0;
   letter-spacing: -0.01em;
@@ -72,13 +72,13 @@ h2 { font-size: var(--step-3); }
 h3 { font-size: var(--step-2); }
 h4 { font-family: var(--font-body); font-weight: 500; font-size: var(--step-0); letter-spacing: 0; }
 
-p { margin: 0 0 1em; max-width: 68ch; }
+p { margin: 0 0 1em; max-width: 68ch; font-size: 1.0625rem; line-height: 1.8;}
 p:last-child { margin-bottom: 0; }
 
 a { color: var(--gold-deep); text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
 a:hover { color: var(--charcoal); }
 
-strong { font-weight: 500; }
+strong { font-weight: 600; }
 
 :focus-visible { outline: 2px solid var(--gold-deep); outline-offset: 3px; }
 
